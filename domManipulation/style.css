@@ -1,18 +1,52 @@
+/* Nadałem kilka swoich styli  */
+
 body {
+    
     font-family: Arial, sans-serif;
     margin: 40px;
+    cursor: pointer;
 }
 
 #title {
-    color: blue;
-    transition: color 0.5s ease;
+    color: cadetblue;
 }
 
 #container {
     margin-top: 20px;
 }
 
-button {
-    padding: 10px 20px;
+p {
+    display: block;
+    width: 250px;
+    text-align: center;
     cursor: pointer;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+p:first-child {
+    padding: 5px;
+}
+
+p:first-child:hover{
+    border: 3px solid black;
+    margin: -3px;
+
+}
+
+p:nth-child(2) {
+    width: 450px;
+}
+
+button {
+    cursor: pointer;
+    padding: 10px 20px;
+    background: #fff;
+    transition: 0.5s;
+}
+
+button:hover {
+    background: #000;
+    color: aliceblue;
+    transition: 0.3s;
 }
